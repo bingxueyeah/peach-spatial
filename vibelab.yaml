@@ -37,7 +37,9 @@ app:
     - "assets/detail-above.jpg"
     - "assets/detail-below.jpg"
   # Optional: 0-3 items; each item needs { file: "<.mp4, <= 500MB>", cover: "<JPG/PNG, 2560x1440, <= 5MB>" }
-  videos: []
+  videos:
+    - file: "assets/PeachSpatial-Demo.mp4"
+      cover: "assets/PeachSpatial-VideoCover.jpg"
 
 version:
   # Required, max 50 characters (e.g. "1.0.0")
