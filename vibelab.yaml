@@ -4,6 +4,7 @@
 app:
   # Optional: auto-filled by `add` (positive integer App ID when bound to an existing app)
   # Required, max 50 characters
+  id: "7719446279452950559"
   name: "Peach Spatial"
   # Required, max 80 characters
   slogan: "A colorful peach in your spatial world."
@@ -21,7 +22,7 @@ app:
   #   - vibelab_server_vibe_app_tag_action_shooter (Action & shooter)
   #   - vibelab_server_vibe_app_tag_competitive (Competitive)
   #   - vibelab_server_all_apps_type_other (Other)
-  tags: ["vibelab_server_vibe_app_tag_media_entertainment"]
+  tags: [ "vibelab_server_vibe_app_tag_media_entertainment" ]
   # Required: game | application
   category: "application"
   # Required: JPG/PNG, 1024x1024, <= 4MB (or uri:<remote_uri>)
@@ -58,6 +59,6 @@ build:
   # Required: AI model name used during development
   ai_model: "GPT-6"
   # Required: at least 1 of body_tracking | hand_tracking | eye_tracking | expression_simulation | avatar | mixed_reality | mixed_reality_capture | controller_support | none (none cannot be combined with others)
-  features: ["none"]
+  features: [ "none" ]
   # Optional: 0-3 unique teammate names, max 20 characters each
   teammates: []
